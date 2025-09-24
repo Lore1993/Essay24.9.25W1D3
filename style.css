@@ -1,14 +1,16 @@
-body{position: absolute;
-  left: 50%;
-  transform: translateX(-50%); 
-  width: 720px;
-  height: 100px;
-font-family: sans-serif,Arial, Helvetica; text-align: center; align-content: center;}
-ul {
-  list-style-position: inside;
-  text-align: center;}
-#logo {height:50px; width: auto;}
-#logos-title {color: dodgerblue; background-color: lightgoldenrodyellow;}
-figcaption {display: flex  grey; font: italic;}
-.c {color: grey;}
-#rosso-i {color: crimson;}
+.logo {display: flex; justify-content: center; } /* CENTRATURA LOGO*/
+#yellowpanel {background-color: lightgoldenrodyellow; border-top: 1px solid yellow;}
+/*COLORE PANNELLO GIALLO*/
+.paneltext {display: flex; justify-content: center; color: cadetblue;}
+/*CENTRATURTA SCRITTA PANNELLO GIALLO*/
+main{  width: 30%;
+  margin: 0 auto;
+  padding: 0%;
+ }
+  .lecturetitle { text-align: center; justify-content: center;}
+  .pictext {text-align: center; color: grey;}
+  #feattitle {color: orangered;}
+  #featborder {border-left: 1px solid yellow; }
+  #ingredtitle {border-bottom: 1px solid lightskyblue; margin-top: 80px;}
+ #Methodtitle {border-bottom: 1px solid lightskyblue; margin-top: 80px;}
+ ol li marker {color: grey;}

@@ -1,0 +1,14 @@
+body{position: absolute;
+  left: 50%;
+  transform: translateX(-50%); 
+  width: 720px;
+  height: 100px;
+font-family: sans-serif,Arial, Helvetica; text-align: center; align-content: center;}
+ul {
+  list-style-position: inside;
+  text-align: center;}
+#logo {height:50px; width: auto;}
+#logos-title {color: dodgerblue; background-color: lightgoldenrodyellow;}
+figcaption {display: flex  grey; font: italic;}
+.c {color: grey;}
+#rosso-i {color: crimson;}
